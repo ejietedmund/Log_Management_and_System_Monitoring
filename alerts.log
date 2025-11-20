@@ -1,0 +1,8 @@
+[2025-11-20 10:19:03] ALERT: Pattern 'database.*failed|connection.*timeout' matched
+  Log: [ERROR] Connection timeout after 30s
+  Source: app.log
+
+[2025-11-20 10:22:50] ALERT: Pattern 'database.*failed|connection.*timeout' matched
+  Log: [ERROR] Connection timeout after 30s
+  Source: app.log
+
