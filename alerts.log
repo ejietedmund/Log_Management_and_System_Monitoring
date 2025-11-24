@@ -6,3 +6,19 @@
   Log: [ERROR] Connection timeout after 30s
   Source: app.log
 
+[2025-11-23 12:09:52] ALERT: Pattern 'database.*' matched
+  Log: [ERROR] Database connection failed
+  Source: app.log
+
+[2025-11-24 11:22:54] ALERT: Pattern 'database.*|database*.timeout' matched
+  Log: [ERROR] Database connection failed
+  Source: app.log
+
+[2025-11-24 14:37:18] ALERT: Pattern 'timeout' matched
+  Log: [ERROR] Connection timeout after 30s
+  Source: app.log
+
+[2025-11-24 15:48:33] ALERT: Pattern 'timeout' matched
+  Log: [ERROR] Connection timeout after 30s
+  Source: app.log
+

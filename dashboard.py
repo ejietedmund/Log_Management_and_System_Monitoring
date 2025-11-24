@@ -268,7 +268,7 @@ class Dashboard:
             "╔═══════════════════════════════════════════════════════════╗",
             "║                     KEYBOARD CONTROLS                     ║",
             "╠═══════════════════════════════════════════════════════════╣",
-            "║  f  - Cycle log level filter (ALL→ERROR→WARN→INFO→ALL)   ║",
+            "║  f  - Cycle log level filter (ALL→ERROR→WARN→INFO→ALL)    ║",
             "║  /  - Enter search mode (type keyword, press Enter)       ║",
             "║  a  - Add alert rule (enter regex pattern)                ║",
             "║  t  - Set time window filter (enter seconds)              ║",
